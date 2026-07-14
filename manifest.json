@@ -1,0 +1,17 @@
+{
+  "short_name": "ZeroDay",
+  "name": "ZeroDay: Stop Impulse Buying",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/10434/10434151.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#000000",
+  "theme_color": "#deff9a",
+  "display": "standalone",
+  "orientation": "portrait"
+}
